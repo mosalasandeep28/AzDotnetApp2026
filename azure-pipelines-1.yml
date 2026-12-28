@@ -42,7 +42,7 @@ steps:
 - task: AzureRmWebAppDeployment@5
   inputs:
     ConnectionType: 'AzureRM'
-    azureSubscription: 'Azure subscription 1(122f401c-02b3-42ba-8043-013125bb7ac7)'
+    azureSubscription: 'Azure subscription 1(d2f10038-40ff-403e-9efe-2435ca0259f9)'
     appType: 'webApp'
     WebAppName: 'dsftestapp'
     packageForLinux: '$(Build.ArtifactStagingDirectory)/**/*.zip'
